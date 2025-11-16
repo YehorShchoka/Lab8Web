@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Лабораторна робота №2</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="menu.css" />
+    <link rel="stylesheet" href="table.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Лабораторна робота №2</h1>
+      <p>Виконав Щока Єгор</p>
+      <p>КН-32</p>
+      <p>Варіант 12</p>
+    </header>
+
+    <nav class="main-menu">
+      <ul>
+        <li><a href="index.html">Головна</a></li>
+        <li><a href="lab2.html">Лабораторна №2</a></li>
+        <li><a href="lab3.html">Лабораторна №3</a></li>
+      </ul>
+    </nav>
+
+    <main>
+      <section id="task1">
+        <h2>Завдання 1 (Варіант 2)</h2>
+        <p>
+          У поле вводу вводиться країна і натискається Enter. При натисканні на
+          Enter зробіть так, щоб введені країни записувалися в абзац під поле
+          вводу через кому. Тобто по кожному натискання Enter в абзац будуть
+          додаватися все нові і нові країни.
+        </p>
+
+        <div class="input-group">
+          <input
+            type="text"
+            id="countryInput"
+            placeholder="Введіть назву країни"
+          />
+        </div>
+        <p id="countriesOutput">Введені країни:</p>
+      </section>
+
+      <section id="task2">
+        <h2>Завдання 2 (Варіант 12)</h2>
+        <p>
+          Дана таблиця з числами. При натисканні на кнопку знайти та виокремити
+          кольором третє максимальне значення та п'яте мінімальне.
+        </p>
+
+        <button onclick="findSpecialValues()">Знайти особливі значення</button>
+        <button onclick="resetTable()">Скинути</button>
+
+        <table id="numbersTable">
+          <tr>
+            <td>15</td>
+            <td>-8</td>
+            <td>23</td>
+            <td>-2</td>
+          </tr>
+          <tr>
+            <td>7</td>
+            <td>-15</td>
+            <td>42</td>
+            <td>11</td>
+          </tr>
+          <tr>
+            <td>-3</td>
+            <td>19</td>
+            <td>8</td>
+            <td>-7</td>
+          </tr>
+          <tr>
+            <td>31</td>
+            <td>-4</td>
+            <td>16</td>
+            <td>5</td>
+          </tr>
+        </table>
+
+        <div id="tableInfo"></div>
+      </section>
+    </main>
+
+    <script src="lab2.js"></script>
+  </body>
+</html>

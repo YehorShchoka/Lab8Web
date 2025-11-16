@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Лабораторна робота №3 - Варіант 12</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="menu.css" />
+    <link rel="stylesheet" href="oop.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Лабораторна робота №3</h1>
+      <p>Виконав Щока Єгор</p>
+      <p>КН-32</p>
+      <p>Варіант 12</p>
+    </header>
+
+    <nav class="main-menu">
+      <ul>
+        <li><a href="index.html">Головна</a></li>
+        <li><a href="lab2.html">Лабораторна №2</a></li>
+        <li><a href="lab3.html">Лабораторна №3</a></li>
+      </ul>
+    </nav>
+
+    <main>
+      <section id="task">
+        <h2>Завдання (Варіант 12)</h2>
+        <p><strong>Базовий клас:</strong> Товар (поле - кількість, ціна)</p>
+        <p><strong>Метод:</strong> Вартість товару</p>
+        <p><strong>Нащадок:</strong> Фломастери (поле - назва, сорт - s)</p>
+        <p>
+          <strong>Зміни в нащадках:</strong> Змінити вартість фломастерів з
+          урахуванням сорту в 1/s раз
+        </p>
+      </section>
+
+      <section id="input-section">
+        <h2>Введення даних</h2>
+        <div class="input-group">
+          <label for="quantity">Кількість товару:</label>
+          <input type="number" id="quantity" value="10" min="1" />
+        </div>
+        <div class="input-group">
+          <label for="price">Ціна за одиницю:</label>
+          <input type="number" id="price" value="25" min="1" step="0.1" />
+        </div>
+        <div class="input-group">
+          <label for="name">Назва фломастерів:</label>
+          <input type="text" id="name" value="Artist Line" />
+        </div>
+        <div class="input-group">
+          <label for="grade">Сорт (1-3, де 1 - найкращий):</label>
+          <select id="grade">
+            <option value="1">1 - Найкращий</option>
+            <option value="2">2 - Середній</option>
+            <option value="3">3 - Базовий</option>
+          </select>
+        </div>
+        <button onclick="calculateCost()">Розрахувати вартість</button>
+        <button onclick="addToTable()">Додати до таблиці</button>
+        <button onclick="clearTable()">Очистити таблицю</button>
+      </section>
+
+      <section id="results-section">
+        <h2>Результати розрахунків</h2>
+        <div id="calculation-result"></div>
+
+        <h3>Таблиця товарів</h3>
+        <table id="products-table">
+          <thead>
+            <tr>
+              <th>Тип</th>
+              <th>Назва</th>
+              <th>Кількість</th>
+              <th>Ціна</th>
+              <th>Сорт</th>
+              <th>Вартість</th>
+            </tr>
+          </thead>
+          <tbody id="products-body"></tbody>
+        </table>
+
+        <div id="summary"></div>
+      </section>
+    </main>
+
+    <script src="lab3.js"></script>
+  </body>
+</html>

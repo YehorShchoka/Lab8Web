@@ -1,0 +1,133 @@
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+  background-color: #3a3a3a;
+  color: #ffffff;
+}
+
+header {
+  color: white;
+  text-align: center;
+  padding: 20px 0;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2.2em;
+}
+
+header p {
+  margin: 5px 0;
+  font-size: 1.1em;
+}
+
+main {
+  max-width: auto;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+section {
+  margin-bottom: 40px;
+  padding: 25px;
+  background-color: #2d3748;
+  border-radius: 10px;
+}
+
+h2 {
+  color: white;
+  margin-top: 0;
+  padding-bottom: 10px;
+}
+
+button {
+  background: rgb(37, 34, 34);
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  cursor: pointer;
+  border-radius: 8px;
+  font-size: 1.1em;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  margin: 5px;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 8px rgba(0, 0, 0, 0.15);
+}
+
+#output {
+  margin-top: 25px;
+}
+
+.concert-item {
+  margin: 15px 0;
+  padding: 20px;
+  background: #f8f9fa;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  color: #2d3748;
+}
+
+.warning {
+  background: #fed7d7;
+}
+
+.alert {
+  background: #c6f6d5;
+}
+
+.info {
+  background: #feebc8;
+}
+
+.location-warning {
+  color: #e53e3e;
+  font-weight: bold;
+  margin-top: 8px;
+  padding: 5px 10px;
+  background: rgba(229, 62, 62, 0.1);
+  border-radius: 4px;
+  display: inline-block;
+}
+
+.concert-title {
+  font-weight: bold;
+  font-size: 1.2em;
+  color: #2d3748;
+  margin-bottom: 8px;
+}
+
+.concert-date {
+  color: #4a5568;
+  font-style: italic;
+  margin-bottom: 8px;
+}
+
+.details {
+  color: #2d3748;
+}
+
+@media (max-width: 768px) {
+  header h1 {
+    font-size: 1.8em;
+  }
+
+  main {
+    padding: 10px;
+  }
+
+  section {
+    padding: 15px;
+  }
+
+  button {
+    width: 100%;
+    margin: 5px 0;
+  }
+}

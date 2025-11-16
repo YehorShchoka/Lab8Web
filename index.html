@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Лабораторна робота №8 - Варіант 12</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="menu.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Лабораторна робота №1</h1>
+      <p>Виконав Щока Єгор</p>
+      <p>КН-32</p>
+      <p>Варіант 12</p>
+    </header>
+
+    <nav class="main-menu">
+      <ul>
+        <li><a href="index.html">Головна</a></li>
+        <li><a href="lab2.html">Лабораторна №2</a></li>
+        <li><a href="lab3.html">Лабораторна №3</a></li>
+      </ul>
+    </nav>
+
+    <main>
+      <section id="task">
+        <h2>Завдання</h2>
+        <p>
+          Створити масиви значень: концертна група чи виконавець; місце
+          проведення концерту; дата проведення концерту. Квиток потрібно
+          придбати за 5 днів до концерту. Вивести повідомлення про те, що
+          сьогодні останній термін придбання квитка, чи сьогодні йде концерт.
+          Якщо не вказано місце проведення концерту, вивести додаткове
+          повідомлення "Невідома адреса проведення концерту".
+        </p>
+      </section>
+
+      <section id="results">
+        <h2>Концертні нагадування</h2>
+        <button onclick="calculateConcerts()">Перевірити концерти</button>
+        <div id="output"></div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

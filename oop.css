@@ -1,0 +1,88 @@
+.input-group {
+  margin: 15px 0;
+}
+
+label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+  color: #e2e8f0;
+}
+
+input,
+select {
+  padding: 10px;
+  border: 2px solid #4a5568;
+  border-radius: 5px;
+  font-size: 1em;
+  width: 100%;
+  max-width: 300px;
+  background-color: white;
+  color: #2d3748;
+}
+
+#calculation-result {
+  margin: 20px 0;
+  padding: 20px;
+  background-color: #f8f9fa;
+  border-radius: 8px;
+  color: #2d3748;
+}
+
+#products-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+  background-color: white;
+}
+
+#products-table th {
+  background-color: #2d3748;
+  color: white;
+  padding: 15px;
+  text-align: left;
+  font-weight: bold;
+}
+
+#products-table td {
+  padding: 12px 15px;
+  border-bottom: 1px solid #e2e8f0;
+  color: #2d3748;
+}
+
+#products-table tr:hover {
+  background-color: #f7fafc;
+}
+
+.product-total {
+  font-weight: bold;
+  background-color: #e6fffa !important;
+}
+
+.markers-total {
+  font-weight: bold;
+  background-color: #fed7d7 !important;
+}
+
+#summary {
+  margin-top: 20px;
+  padding: 20px;
+  background-color: #f8f9fa;
+  border-radius: 8px;
+  color: #2d3748;
+}
+
+@media (max-width: 768px) {
+  .class-box {
+    padding: 15px;
+  }
+
+  #products-table {
+    font-size: 0.9em;
+  }
+
+  #products-table th,
+  #products-table td {
+    padding: 8px 10px;
+  }
+}
